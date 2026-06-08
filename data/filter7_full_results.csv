@@ -1,0 +1,194 @@
+ticker,company_name,sector,macro_bucket,de_ratio,de_threshold,f7_status,f7_note
+AARTIIND,Aarti Industries,Chemicals,MANUFACTURING,0.45,1.5,PASS,
+ABB,ABB India,Capital Goods,MANUFACTURING,0.0,1.5,PASS,
+ABBOTINDIA,Abbott India,Pharma,MANUFACTURING,0.05,1.5,PASS,
+ABCAPITAL,Aditya Birla Capital,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+ABFRL,Aditya Birla Fashion,Retail,SERVICES,1.2,0.5,FAIL,D/E 1.20 exceeds SERVICES threshold of 0.5; Elevated D/E for asset-light sector
+ACC,ACC,Cement,MANUFACTURING,0.1,1.5,PASS,
+ADANIENT,Adani Enterprises,Conglomerate,OTHERS,0.9,1.0,BORDERLINE,D/E 0.90 is within 10% of 1.0 limit
+ADANIGREEN,Adani Green Energy,Power-Renewable,MANUFACTURING,3.8,1.5,FAIL,D/E 3.80 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+ADANIPORTS,Adani Ports & SEZ,Infrastructure,MANUFACTURING,1.2,1.5,PASS,
+ALKEM,Alkem Laboratories,Pharma,MANUFACTURING,0.18,1.5,PASS,
+AMBUJACEM,Ambuja Cements,Cement,MANUFACTURING,0.05,1.5,PASS,
+ANGELONE,Angel One,Broking/Fintech,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+APOLLOHOSP,Apollo Hospitals,Healthcare Services,SERVICES,0.4,0.5,PASS,Elevated D/E for asset-light sector
+APOLLOTYRE,Apollo Tyres,Auto Ancillary,MANUFACTURING,0.35,1.5,PASS,
+ASHOKLEY,Ashok Leyland,Auto-CV,MANUFACTURING,0.8,1.5,PASS,
+ASIANPAINT,Asian Paints,Consumer,MANUFACTURING,0.1,1.5,PASS,
+ASTRAL,Astral,Building Products,MANUFACTURING,0.05,1.5,PASS,
+ATUL,Atul,Chemicals,MANUFACTURING,0.05,1.5,PASS,
+AUBANK,AU Small Finance Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+AUROPHARMA,Aurobindo Pharma,Pharma,MANUFACTURING,0.3,1.5,PASS,
+AXISBANK,Axis Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+BAJAJ_AUTO,Bajaj Auto,Auto-2W,MANUFACTURING,0.0,1.5,PASS,
+BAJAJFINSV,Bajaj Finserv,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+BAJFINANCE,Bajaj Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+BALKRISIND,Balkrishna Industries,Tyres,MANUFACTURING,0.1,1.5,PASS,
+BALRAMCHIN,Balrampur Chini Mills,Sugar,MANUFACTURING,0.05,1.5,PASS,
+BANDHANBNK,Bandhan Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+BANKBARODA,Bank of Baroda,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+BATAINDIA,Bata India,Consumer,SERVICES,0.15,0.5,PASS,
+BEL,Bharat Electronics,Defence,MANUFACTURING,0.0,1.5,PASS,
+BERGEPAINT,Berger Paints,Consumer,MANUFACTURING,0.15,1.5,PASS,
+BHARATFORG,Bharat Forge,Capital Goods,MANUFACTURING,0.45,1.5,PASS,
+BHARTIARTL,Bharti Airtel,Telecom,MANUFACTURING,2.5,1.5,FAIL,D/E 2.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+BHEL,BHEL,Capital Goods,MANUFACTURING,0.1,1.5,PASS,
+BIOCON,Biocon,Pharma,MANUFACTURING,1.2,1.5,PASS,
+BOSCHLTD,Bosch,Auto Ancillary,MANUFACTURING,0.01,1.5,PASS,
+BPCL,BPCL,Oil & Gas,MANUFACTURING,0.6,1.5,PASS,
+BRITANNIA,Britannia Industries,FMCG,MANUFACTURING,0.15,1.5,PASS,
+BSOFT,Birlasoft,IT,SERVICES,0.05,0.5,PASS,
+CANBK,Canara Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+CANFINHOME,Can Fin Homes,HFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+CHAMBLFERT,Chambal Fertilisers,Fertilizers,MANUFACTURING,0.01,1.5,PASS,
+CHOLAFIN,Cholamandalam Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+CIPLA,Cipla,Pharma,MANUFACTURING,0.1,1.5,PASS,
+COALINDIA,Coal India,Mining,MANUFACTURING,0.05,1.5,PASS,
+COFORGE,Coforge,IT,SERVICES,0.14,0.5,PASS,
+COLPAL,Colgate-Palmolive,FMCG,MANUFACTURING,0.0,1.5,PASS,
+CONCOR,Container Corp,Logistics,SERVICES,0.05,0.5,PASS,
+COROMANDEL,Coromandel International,Fertilizers,MANUFACTURING,0.12,1.5,PASS,
+CROMPTON,Crompton Greaves CE,Consumer Durables,MANUFACTURING,0.15,1.5,PASS,
+CUB,City Union Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+CUMMINSIND,Cummins India,Capital Goods,MANUFACTURING,0.0,1.5,PASS,
+DABUR,Dabur India,FMCG,MANUFACTURING,0.1,1.5,PASS,
+DALBHARAT,Dalmia Bharat,Cement,MANUFACTURING,0.3,1.5,PASS,
+DEEPAKNTR,Deepak Nitrite,Chemicals,MANUFACTURING,0.05,1.5,PASS,
+DELTACORP,Delta Corp,Hospitality,SERVICES,0.15,0.5,PASS,
+DIVISLAB,Divi's Laboratories,Pharma,MANUFACTURING,0.0,1.5,PASS,
+DIXON,Dixon Technologies,Electronics,MANUFACTURING,0.1,1.5,PASS,
+DLF,DLF,Real Estate,MANUFACTURING,0.25,1.5,PASS,
+DRREDDY,Dr Reddy's Labs,Pharma,MANUFACTURING,0.08,1.5,PASS,
+EICHERMOT,Eicher Motors,Auto-2W,MANUFACTURING,0.0,1.5,PASS,
+ESCORTS,Escorts Kubota,Auto,MANUFACTURING,0.05,1.5,PASS,
+EXIDEIND,Exide Industries,Auto Ancillary,MANUFACTURING,0.25,1.5,PASS,
+FEDERALBNK,Federal Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+GAIL,GAIL India,Oil & Gas,MANUFACTURING,0.15,1.5,PASS,
+GLENMARK,Glenmark Pharma,Pharma,MANUFACTURING,0.35,1.5,PASS,
+GMRINFRA,GMR Airports Infra,Infrastructure,MANUFACTURING,2.5,1.5,FAIL,D/E 2.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+GNFC,GNFC,Chemicals,MANUFACTURING,0.0,1.5,PASS,
+GODREJCP,Godrej Consumer,FMCG,MANUFACTURING,0.25,1.5,PASS,
+GODREJPROP,Godrej Properties,Real Estate,MANUFACTURING,1.8,1.5,FAIL,D/E 1.80 exceeds MANUFACTURING threshold of 1.5
+GRANULES,Granules India,Pharma,MANUFACTURING,0.3,1.5,PASS,
+GRASIM,Grasim Industries,Cement/Diversified,MANUFACTURING,0.4,1.5,PASS,
+HAL,Hindustan Aeronautics,Defence,MANUFACTURING,0.0,1.5,PASS,
+HAVELLS,Havells India,Consumer Durables,MANUFACTURING,0.0,1.5,PASS,
+HCLTECH,HCL Technologies,IT,SERVICES,0.05,0.5,PASS,
+HDFC,HDFC Ltd,HFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+HDFCAMC,HDFC AMC,AMC,SERVICES,0.0,0.5,PASS,
+HDFCBANK,HDFC Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+HDFCLIFE,HDFC Life Insurance,Insurance,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+HEROMOTOCO,Hero MotoCorp,Auto-2W,MANUFACTURING,0.0,1.5,PASS,
+HINDALCO,Hindalco Industries,Metals,MANUFACTURING,0.8,1.5,PASS,
+HINDCOPPER,Hindustan Copper,Mining,MANUFACTURING,0.1,1.5,PASS,
+HINDPETRO,HPCL,Oil & Gas,MANUFACTURING,0.8,1.5,PASS,
+HINDUNILVR,Hindustan Unilever,FMCG,MANUFACTURING,0.0,1.5,PASS,
+HONAUT,Honeywell Automation,Capital Goods,MANUFACTURING,0.0,1.5,PASS,
+IBULHSGFIN,Indiabulls Housing,HFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+ICICIBANK,ICICI Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+ICICIGI,ICICI Lombard,Insurance,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+ICICIPRULI,ICICI Prudential Life,Insurance,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+IDEA,Vodafone Idea,Telecom,MANUFACTURING,-1.0,1.5,AUTO_FAIL,Negative equity — company excluded
+IDFCFIRSTB,IDFC First Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+IEX,Indian Energy Exchange,Exchange,SERVICES,0.0,0.5,PASS,
+IGL,Indraprastha Gas,Oil & Gas,MANUFACTURING,0.05,1.5,PASS,
+INDHOTEL,Indian Hotels,Hospitality,SERVICES,0.3,0.5,PASS,Elevated D/E for asset-light sector
+INDIACEM,India Cements,Cement,MANUFACTURING,0.7,1.5,PASS,
+INDIAMART,IndiaMART InterMESH,Internet,SERVICES,0.0,0.5,PASS,
+INDIANB,Indian Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+INDIGO,InterGlobe Aviation,Aviation,SERVICES,0.8,0.5,FAIL,D/E 0.80 exceeds SERVICES threshold of 0.5; Elevated D/E for asset-light sector
+INDUSINDBK,IndusInd Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+INDUSTOWER,Indus Towers,Telecom Infra,MANUFACTURING,0.5,1.5,PASS,
+INFY,Infosys,IT,SERVICES,0.08,0.5,PASS,
+IOC,Indian Oil Corp,Oil & Gas,MANUFACTURING,0.7,1.5,PASS,
+IPCALAB,Ipca Laboratories,Pharma,MANUFACTURING,0.1,1.5,PASS,
+IRCTC,IRCTC,Services,SERVICES,0.0,0.5,PASS,
+ITC,ITC,FMCG/Diversified,MANUFACTURING,0.0,1.5,PASS,
+JINDALSTEL,Jindal Steel & Power,Steel,MANUFACTURING,0.6,1.5,PASS,
+JKCEMENT,JK Cement,Cement,MANUFACTURING,0.4,1.5,PASS,
+JSWENERGY,JSW Energy,Power,MANUFACTURING,1.2,1.5,PASS,
+JSWSTEEL,JSW Steel,Steel,MANUFACTURING,1.5,1.5,FAIL,D/E 1.50 exceeds MANUFACTURING threshold of 1.5
+JUBLFOOD,Jubilant FoodWorks,QSR,SERVICES,0.3,0.5,PASS,Elevated D/E for asset-light sector
+KOTAKBANK,Kotak Mahindra Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+LALPATHLAB,Dr Lal PathLabs,Diagnostics,SERVICES,0.0,0.5,PASS,
+LAURUSLABS,Laurus Labs,Pharma,MANUFACTURING,0.35,1.5,PASS,
+LICHSGFIN,LIC Housing Finance,HFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+LT,Larsen & Toubro,Infrastructure,MANUFACTURING,0.6,1.5,PASS,
+LTIM,LTIMindtree,IT,SERVICES,0.02,0.5,PASS,
+LTTS,L&T Technology Svcs,IT,SERVICES,0.05,0.5,PASS,
+LUPIN,Lupin,Pharma,MANUFACTURING,0.15,1.5,PASS,
+M_M,Mahindra & Mahindra,Auto,MANUFACTURING,0.6,1.5,PASS,
+M_MFIN,Mahindra Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+MANAPPURAM,Manappuram Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+MARICO,Marico,FMCG,MANUFACTURING,0.0,1.5,PASS,
+MARUTI,Maruti Suzuki,Auto-PV,MANUFACTURING,0.02,1.5,PASS,
+MCDOWELL_N,United Spirits,Beverages,MANUFACTURING,0.1,1.5,PASS,
+MCX,MCX,Exchange,SERVICES,0.0,0.5,PASS,
+METROPOLIS,Metropolis Healthcare,Diagnostics,SERVICES,0.15,0.5,PASS,
+MFSL,Max Financial Svcs,Insurance,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+MGL,Mahanagar Gas,Oil & Gas,MANUFACTURING,0.0,1.5,PASS,
+MOTHERSON,Samvardhana Motherson,Auto Ancillary,MANUFACTURING,0.7,1.5,PASS,
+MPHASIS,Mphasis,IT,SERVICES,0.1,0.5,PASS,
+MRF,MRF,Tyres,MANUFACTURING,0.1,1.5,PASS,
+MUTHOOTFIN,Muthoot Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+NATIONALUM,National Aluminium,Metals,MANUFACTURING,0.0,1.5,PASS,
+NAUKRI,Info Edge (Naukri),Internet,SERVICES,0.0,0.5,PASS,
+NAVINFLUOR,Navin Fluorine,Chemicals,MANUFACTURING,0.15,1.5,PASS,
+NESTLEIND,Nestle India,FMCG,MANUFACTURING,0.0,1.5,PASS,
+NMDC,NMDC,Mining,MANUFACTURING,0.05,1.5,PASS,
+NTPC,NTPC,Power,MANUFACTURING,1.36,1.5,BORDERLINE,D/E 1.36 is within 10% of 1.5 limit
+OBEROIRLTY,Oberoi Realty,Real Estate,MANUFACTURING,0.3,1.5,PASS,
+OFSS,Oracle Fin Services,IT,SERVICES,0.0,0.5,PASS,
+ONGC,ONGC,Oil & Gas,MANUFACTURING,0.35,1.5,PASS,
+PAGEIND,Page Industries,Consumer,MANUFACTURING,0.05,1.5,PASS,
+PEL,Piramal Enterprises,Diversified,OTHERS,0.8,1.0,PASS,
+PERSISTENT,Persistent Systems,IT,SERVICES,0.05,0.5,PASS,
+PETRONET,Petronet LNG,Oil & Gas,MANUFACTURING,0.1,1.5,PASS,
+PFC,Power Finance Corp,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+PIDILITIND,Pidilite Industries,Chemicals,MANUFACTURING,0.1,1.5,PASS,
+PIIND,PI Industries,Chemicals,MANUFACTURING,0.05,1.5,PASS,
+PNB,Punjab National Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+POLYCAB,Polycab India,Capital Goods,MANUFACTURING,0.05,1.5,PASS,
+POWERGRID,Power Grid Corp,Power-Transmission,MANUFACTURING,1.5,1.5,FAIL,D/E 1.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+PVRINOX,PVR INOX,Entertainment,SERVICES,0.45,0.5,BORDERLINE,D/E 0.45 is within 10% of 0.5 limit; Elevated D/E for asset-light sector
+RAIN,Rain Industries,Chemicals,MANUFACTURING,1.0,1.5,PASS,
+RAMCOCEM,Ramco Cements,Cement,MANUFACTURING,0.35,1.5,PASS,
+RBLBANK,RBL Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+RECLTD,REC,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+RELIANCE,Reliance Industries,Oil & Gas/Diversified,MANUFACTURING,0.5,1.5,PASS,
+SAIL,SAIL,Steel,MANUFACTURING,0.9,1.5,PASS,
+SBICARD,SBI Cards,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+SBILIFE,SBI Life Insurance,Insurance,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+SBIN,State Bank of India,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+SHREECEM,Shree Cement,Cement,MANUFACTURING,0.1,1.5,PASS,
+SHRIRAMFIN,Shriram Finance,NBFC,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+SIEMENS,Siemens,Capital Goods,MANUFACTURING,0.0,1.5,PASS,
+SRF,SRF,Chemicals,MANUFACTURING,0.55,1.5,PASS,
+SUNPHARMA,Sun Pharma,Pharma,MANUFACTURING,0.05,1.5,PASS,
+SUNTV,Sun TV Network,Media,SERVICES,0.0,0.5,PASS,
+SYNGENE,Syngene International,Pharma,MANUFACTURING,0.2,1.5,PASS,
+TATACHEM,Tata Chemicals,Chemicals,MANUFACTURING,0.4,1.5,PASS,
+TATACOMM,Tata Communications,Telecom,MANUFACTURING,0.8,1.5,PASS,
+TATACONSUM,Tata Consumer Products,FMCG,MANUFACTURING,0.2,1.5,PASS,
+TATAELXSI,Tata Elxsi,IT,SERVICES,0.0,0.5,PASS,
+TATAMOTORS,Tata Motors,Auto,MANUFACTURING,1.3,1.5,PASS,
+TATAPOWER,Tata Power,Power,MANUFACTURING,2.2,1.5,FAIL,D/E 2.20 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+TATASTEEL,Tata Steel,Steel,MANUFACTURING,1.2,1.5,PASS,
+TCS,TCS,IT,SERVICES,0.0,0.5,PASS,
+TECHM,Tech Mahindra,IT,SERVICES,0.1,0.5,PASS,
+TITAN,Titan Company,Consumer,MANUFACTURING,0.15,1.5,PASS,
+TORNTPHARM,Torrent Pharma,Pharma,MANUFACTURING,0.6,1.5,PASS,
+TORNTPOWER,Torrent Power,Power,MANUFACTURING,1.8,1.5,FAIL,D/E 1.80 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+TRENT,Trent (Westside),Retail,SERVICES,0.2,0.5,PASS,Elevated D/E for asset-light sector
+TVSMOTOR,TVS Motor,Auto-2W,MANUFACTURING,0.5,1.5,PASS,
+UBL,United Breweries,Beverages,MANUFACTURING,0.1,1.5,PASS,
+ULTRACEMCO,UltraTech Cement,Cement,MANUFACTURING,0.25,1.5,PASS,
+UNIONBANK,Union Bank,Bank,BANKING,,,USE_ALT_METRIC,D/E not applicable. Check: Tier-1 CAR >= 12% AND Gross NPA < 3%
+UNITDSPR,United Spirits,Beverages,MANUFACTURING,0.1,1.5,PASS,
+UPL,UPL,Chemicals/Agro,MANUFACTURING,1.1,1.5,PASS,
+VBL,Varun Beverages,Beverages,MANUFACTURING,0.8,1.5,PASS,
+VEDL,Vedanta,Metals/Mining,MANUFACTURING,1.4,1.5,BORDERLINE,D/E 1.40 is within 10% of 1.5 limit
+VOLTAS,Voltas,Consumer Durables,MANUFACTURING,0.05,1.5,PASS,
+WIPRO,Wipro,IT,SERVICES,0.03,0.5,PASS,
+ZEEL,Zee Entertainment,Media,SERVICES,0.1,0.5,PASS,
+ZYDUSLIFE,Zydus Lifesciences,Pharma,MANUFACTURING,0.12,1.5,PASS,

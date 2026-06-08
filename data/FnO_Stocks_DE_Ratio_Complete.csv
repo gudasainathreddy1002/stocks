@@ -1,0 +1,194 @@
+ticker,company_name,sector,macro_bucket,de_ratio,de_threshold,de_status,borderline_lower,borderline_upper,data_source,notes
+AARTIIND,Aarti Industries,Chemicals,MANUFACTURING,0.45,1.5,PASS,1.35,1.5,Screener,
+ABB,ABB India,Capital Goods,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+ABBOTINDIA,Abbott India,Pharma,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+ABCAPITAL,Aditya Birla Capital,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+ABFRL,Aditya Birla Fashion,Retail,SERVICES,1.2,0.5,FAIL,0.45,0.5,Public,High for services
+ACC,ACC,Cement,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+ADANIENT,Adani Enterprises,Conglomerate,OTHERS,0.9,1.0,BORDERLINE,0.9,1.0,Public,
+ADANIGREEN,Adani Green Energy,Power-Renewable,MANUFACTURING,3.8,1.5,FAIL,1.35,1.5,Public,High — renewable capex
+ADANIPORTS,Adani Ports & SEZ,Infrastructure,MANUFACTURING,1.2,1.5,PASS,1.35,1.5,Public,
+ALKEM,Alkem Laboratories,Pharma,MANUFACTURING,0.18,1.5,PASS,1.35,1.5,Screener,
+AMBUJACEM,Ambuja Cements,Cement,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+ANGELONE,Angel One,Broking/Fintech,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR metrics
+APOLLOHOSP,Apollo Hospitals,Healthcare Services,SERVICES,0.4,0.5,PASS,0.45,0.5,Public,
+APOLLOTYRE,Apollo Tyres,Auto Ancillary,MANUFACTURING,0.35,1.5,PASS,1.35,1.5,Screener,
+ASHOKLEY,Ashok Leyland,Auto-CV,MANUFACTURING,0.8,1.5,PASS,1.35,1.5,Screener,
+ASIANPAINT,Asian Paints,Consumer,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+ASTRAL,Astral,Building Products,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+ATUL,Atul,Chemicals,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+AUBANK,AU Small Finance Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+AUROPHARMA,Aurobindo Pharma,Pharma,MANUFACTURING,0.3,1.5,PASS,1.35,1.5,Screener,
+AXISBANK,Axis Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,CAR=16.55% NPA=1.43%
+BAJAJ_AUTO,Bajaj Auto,Auto-2W,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+BAJAJFINSV,Bajaj Finserv,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+BAJFINANCE,Bajaj Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+BALKRISIND,Balkrishna Industries,Tyres,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+BALRAMCHIN,Balrampur Chini Mills,Sugar,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+BANDHANBNK,Bandhan Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+BANKBARODA,Bank of Baroda,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+BATAINDIA,Bata India,Consumer,SERVICES,0.15,0.5,PASS,0.45,0.5,Screener,
+BEL,Bharat Electronics,Defence,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+BERGEPAINT,Berger Paints,Consumer,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Screener,
+BHARATFORG,Bharat Forge,Capital Goods,MANUFACTURING,0.45,1.5,PASS,1.35,1.5,Screener,
+BHARTIARTL,Bharti Airtel,Telecom,MANUFACTURING,2.5,1.5,FAIL,1.35,1.5,Public,Spectrum debt
+BHEL,BHEL,Capital Goods,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Public,
+BIOCON,Biocon,Pharma,MANUFACTURING,1.2,1.5,PASS,1.35,1.5,Screener,High for pharma
+BOSCHLTD,Bosch,Auto Ancillary,MANUFACTURING,0.01,1.5,PASS,1.35,1.5,Screener,
+BPCL,BPCL,Oil & Gas,MANUFACTURING,0.6,1.5,PASS,1.35,1.5,Public,
+BRITANNIA,Britannia Industries,FMCG,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Screener,
+BSOFT,Birlasoft,IT,SERVICES,0.05,0.5,PASS,0.45,0.5,Public,
+CANBK,Canara Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+CANFINHOME,Can Fin Homes,HFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+CHAMBLFERT,Chambal Fertilisers,Fertilizers,MANUFACTURING,0.01,1.5,PASS,1.35,1.5,Screener,
+CHOLAFIN,Cholamandalam Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+CIPLA,Cipla,Pharma,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+COALINDIA,Coal India,Mining,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Public,
+COFORGE,Coforge,IT,SERVICES,0.14,0.5,PASS,0.45,0.5,Screener,
+COLPAL,Colgate-Palmolive,FMCG,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+CONCOR,Container Corp,Logistics,SERVICES,0.05,0.5,PASS,0.45,0.5,Public,
+COROMANDEL,Coromandel International,Fertilizers,MANUFACTURING,0.12,1.5,PASS,1.35,1.5,Screener,
+CROMPTON,Crompton Greaves CE,Consumer Durables,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Screener,
+CUB,City Union Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+CUMMINSIND,Cummins India,Capital Goods,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+DABUR,Dabur India,FMCG,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+DALBHARAT,Dalmia Bharat,Cement,MANUFACTURING,0.3,1.5,PASS,1.35,1.5,Public,
+DEEPAKNTR,Deepak Nitrite,Chemicals,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+DELTACORP,Delta Corp,Hospitality,SERVICES,0.15,0.5,PASS,0.45,0.5,Public,
+DIVISLAB,Divi's Laboratories,Pharma,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+DIXON,Dixon Technologies,Electronics,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+DLF,DLF,Real Estate,MANUFACTURING,0.25,1.5,PASS,1.35,1.5,Public,
+DRREDDY,Dr Reddy's Labs,Pharma,MANUFACTURING,0.08,1.5,PASS,1.35,1.5,Screener,
+EICHERMOT,Eicher Motors,Auto-2W,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+ESCORTS,Escorts Kubota,Auto,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+EXIDEIND,Exide Industries,Auto Ancillary,MANUFACTURING,0.25,1.5,PASS,1.35,1.5,Screener,
+FEDERALBNK,Federal Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+GAIL,GAIL India,Oil & Gas,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Public,
+GLENMARK,Glenmark Pharma,Pharma,MANUFACTURING,0.35,1.5,PASS,1.35,1.5,Screener,
+GMRINFRA,GMR Airports Infra,Infrastructure,MANUFACTURING,2.5,1.5,FAIL,1.35,1.5,Public,Airport capex
+GNFC,GNFC,Chemicals,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Public,Zero debt
+GODREJCP,Godrej Consumer,FMCG,MANUFACTURING,0.25,1.5,PASS,1.35,1.5,Screener,
+GODREJPROP,Godrej Properties,Real Estate,MANUFACTURING,1.8,1.5,FAIL,1.35,1.5,Public,
+GRANULES,Granules India,Pharma,MANUFACTURING,0.3,1.5,PASS,1.35,1.5,Public,
+GRASIM,Grasim Industries,Cement/Diversified,MANUFACTURING,0.4,1.5,PASS,1.35,1.5,Public,
+HAL,Hindustan Aeronautics,Defence,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+HAVELLS,Havells India,Consumer Durables,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+HCLTECH,HCL Technologies,IT,SERVICES,0.05,0.5,PASS,0.45,0.5,Screener,
+HDFC,HDFC Ltd,HFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Merged with HDFC Bank
+HDFCAMC,HDFC AMC,AMC,SERVICES,0.0,0.5,PASS,0.45,0.5,Screener,Zero debt
+HDFCBANK,HDFC Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,D/E=1.26 CAR=16.2% NPA=1.24%
+HDFCLIFE,HDFC Life Insurance,Insurance,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use solvency ratio
+HEROMOTOCO,Hero MotoCorp,Auto-2W,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+HINDALCO,Hindalco Industries,Metals,MANUFACTURING,0.8,1.5,PASS,1.35,1.5,Public,
+HINDCOPPER,Hindustan Copper,Mining,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Public,
+HINDPETRO,HPCL,Oil & Gas,MANUFACTURING,0.8,1.5,PASS,1.35,1.5,Public,
+HINDUNILVR,Hindustan Unilever,FMCG,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+HONAUT,Honeywell Automation,Capital Goods,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+IBULHSGFIN,Indiabulls Housing,HFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+ICICIBANK,ICICI Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,D/E=0.59 CAR=16.1% NPA=1.96%
+ICICIGI,ICICI Lombard,Insurance,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use solvency ratio
+ICICIPRULI,ICICI Prudential Life,Insurance,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use solvency ratio
+IDEA,Vodafone Idea,Telecom,MANUFACTURING,-1.0,1.5,AUTO_FAIL,1.35,1.5,Public,NEGATIVE EQUITY — AUTO FAIL
+IDFCFIRSTB,IDFC First Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+IEX,Indian Energy Exchange,Exchange,SERVICES,0.0,0.5,PASS,0.45,0.5,Screener,Zero debt
+IGL,Indraprastha Gas,Oil & Gas,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+INDHOTEL,Indian Hotels,Hospitality,SERVICES,0.3,0.5,PASS,0.45,0.5,Public,
+INDIACEM,India Cements,Cement,MANUFACTURING,0.7,1.5,PASS,1.35,1.5,Public,
+INDIAMART,IndiaMART InterMESH,Internet,SERVICES,0.0,0.5,PASS,0.45,0.5,Screener,Zero debt
+INDIANB,Indian Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+INDIGO,InterGlobe Aviation,Aviation,SERVICES,0.8,0.5,FAIL,0.45,0.5,Public,Lease liabilities
+INDUSINDBK,IndusInd Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+INDUSTOWER,Indus Towers,Telecom Infra,MANUFACTURING,0.5,1.5,PASS,1.35,1.5,Public,
+INFY,Infosys,IT,SERVICES,0.08,0.5,PASS,0.45,0.5,SEC Filing,Incl lease liabilities
+IOC,Indian Oil Corp,Oil & Gas,MANUFACTURING,0.7,1.5,PASS,1.35,1.5,Public,
+IPCALAB,Ipca Laboratories,Pharma,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+IRCTC,IRCTC,Services,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+ITC,ITC,FMCG/Diversified,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+JINDALSTEL,Jindal Steel & Power,Steel,MANUFACTURING,0.6,1.5,PASS,1.35,1.5,Public,
+JKCEMENT,JK Cement,Cement,MANUFACTURING,0.4,1.5,PASS,1.35,1.5,Public,
+JSWENERGY,JSW Energy,Power,MANUFACTURING,1.2,1.5,PASS,1.35,1.5,Public,
+JSWSTEEL,JSW Steel,Steel,MANUFACTURING,1.5,1.5,FAIL,1.35,1.5,Public,BORDERLINE at 1.5
+JUBLFOOD,Jubilant FoodWorks,QSR,SERVICES,0.3,0.5,PASS,0.45,0.5,Public,
+KOTAKBANK,Kotak Mahindra Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,CAR=21.9% NPA=1.50%
+LALPATHLAB,Dr Lal PathLabs,Diagnostics,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+LAURUSLABS,Laurus Labs,Pharma,MANUFACTURING,0.35,1.5,PASS,1.35,1.5,Screener,
+LICHSGFIN,LIC Housing Finance,HFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+LT,Larsen & Toubro,Infrastructure,MANUFACTURING,0.6,1.5,PASS,1.35,1.5,Public,Ex-financial subs
+LTIM,LTIMindtree,IT,SERVICES,0.02,0.5,PASS,0.45,0.5,Public,
+LTTS,L&T Technology Svcs,IT,SERVICES,0.05,0.5,PASS,0.45,0.5,Public,
+LUPIN,Lupin,Pharma,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Screener,
+M_M,Mahindra & Mahindra,Auto,MANUFACTURING,0.6,1.5,PASS,1.35,1.5,Screener,
+M_MFIN,Mahindra Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+MANAPPURAM,Manappuram Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+MARICO,Marico,FMCG,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+MARUTI,Maruti Suzuki,Auto-PV,MANUFACTURING,0.02,1.5,PASS,1.35,1.5,Screener,
+MCDOWELL_N,United Spirits,Beverages,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+MCX,MCX,Exchange,SERVICES,0.0,0.5,PASS,0.45,0.5,Screener,Zero debt
+METROPOLIS,Metropolis Healthcare,Diagnostics,SERVICES,0.15,0.5,PASS,0.45,0.5,Public,
+MFSL,Max Financial Svcs,Insurance,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use solvency ratio
+MGL,Mahanagar Gas,Oil & Gas,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+MOTHERSON,Samvardhana Motherson,Auto Ancillary,MANUFACTURING,0.7,1.5,PASS,1.35,1.5,Screener,
+MPHASIS,Mphasis,IT,SERVICES,0.1,0.5,PASS,0.45,0.5,Public,
+MRF,MRF,Tyres,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+MUTHOOTFIN,Muthoot Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+NATIONALUM,National Aluminium,Metals,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+NAUKRI,Info Edge (Naukri),Internet,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+NAVINFLUOR,Navin Fluorine,Chemicals,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Screener,
+NESTLEIND,Nestle India,FMCG,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+NMDC,NMDC,Mining,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Public,
+NTPC,NTPC,Power,MANUFACTURING,1.36,1.5,BORDERLINE,1.35,1.5,Public,ICR check required
+OBEROIRLTY,Oberoi Realty,Real Estate,MANUFACTURING,0.3,1.5,PASS,1.35,1.5,Public,
+OFSS,Oracle Fin Services,IT,SERVICES,0.0,0.5,PASS,0.45,0.5,Screener,Zero debt
+ONGC,ONGC,Oil & Gas,MANUFACTURING,0.35,1.5,PASS,1.35,1.5,Public,
+PAGEIND,Page Industries,Consumer,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+PEL,Piramal Enterprises,Diversified,OTHERS,0.8,1.0,PASS,0.9,1.0,Public,
+PERSISTENT,Persistent Systems,IT,SERVICES,0.05,0.5,PASS,0.45,0.5,Public,
+PETRONET,Petronet LNG,Oil & Gas,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Public,
+PFC,Power Finance Corp,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+PIDILITIND,Pidilite Industries,Chemicals,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+PIIND,PI Industries,Chemicals,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+PNB,Punjab National Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+POLYCAB,Polycab India,Capital Goods,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+POWERGRID,Power Grid Corp,Power-Transmission,MANUFACTURING,1.5,1.5,FAIL,1.35,1.5,Public,BORDERLINE at 1.5
+PVRINOX,PVR INOX,Entertainment,SERVICES,0.45,0.5,BORDERLINE,0.45,0.5,Public,
+RAIN,Rain Industries,Chemicals,MANUFACTURING,1.0,1.5,PASS,1.35,1.5,Public,
+RAMCOCEM,Ramco Cements,Cement,MANUFACTURING,0.35,1.5,PASS,1.35,1.5,Public,
+RBLBANK,RBL Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+RECLTD,REC,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+RELIANCE,Reliance Industries,Oil & Gas/Diversified,MANUFACTURING,0.5,1.5,PASS,1.35,1.5,Public,
+SAIL,SAIL,Steel,MANUFACTURING,0.9,1.5,PASS,1.35,1.5,Public,
+SBICARD,SBI Cards,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+SBILIFE,SBI Life Insurance,Insurance,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use solvency ratio
+SBIN,State Bank of India,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,D/E=1.16 CAR=13.98% NPA=2.04%
+SHREECEM,Shree Cement,Cement,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+SHRIRAMFIN,Shriram Finance,NBFC,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+SIEMENS,Siemens,Capital Goods,MANUFACTURING,0.0,1.5,PASS,1.35,1.5,Screener,Zero debt
+SRF,SRF,Chemicals,MANUFACTURING,0.55,1.5,PASS,1.35,1.5,Public,
+SUNPHARMA,Sun Pharma,Pharma,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+SUNTV,Sun TV Network,Media,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+SYNGENE,Syngene International,Pharma,MANUFACTURING,0.2,1.5,PASS,1.35,1.5,Public,
+TATACHEM,Tata Chemicals,Chemicals,MANUFACTURING,0.4,1.5,PASS,1.35,1.5,Public,
+TATACOMM,Tata Communications,Telecom,MANUFACTURING,0.8,1.5,PASS,1.35,1.5,Public,
+TATACONSUM,Tata Consumer Products,FMCG,MANUFACTURING,0.2,1.5,PASS,1.35,1.5,Screener,
+TATAELXSI,Tata Elxsi,IT,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+TATAMOTORS,Tata Motors,Auto,MANUFACTURING,1.3,1.5,PASS,1.35,1.5,Screener,
+TATAPOWER,Tata Power,Power,MANUFACTURING,2.2,1.5,FAIL,1.35,1.5,Public,Renewable capex
+TATASTEEL,Tata Steel,Steel,MANUFACTURING,1.2,1.5,PASS,1.35,1.5,Public,
+TCS,TCS,IT,SERVICES,0.0,0.5,PASS,0.45,0.5,Public,Zero debt
+TECHM,Tech Mahindra,IT,SERVICES,0.1,0.5,PASS,0.45,0.5,Public,
+TITAN,Titan Company,Consumer,MANUFACTURING,0.15,1.5,PASS,1.35,1.5,Public,
+TORNTPHARM,Torrent Pharma,Pharma,MANUFACTURING,0.6,1.5,PASS,1.35,1.5,Screener,High for pharma
+TORNTPOWER,Torrent Power,Power,MANUFACTURING,1.8,1.5,FAIL,1.35,1.5,Public,
+TRENT,Trent (Westside),Retail,SERVICES,0.2,0.5,PASS,0.45,0.5,Public,
+TVSMOTOR,TVS Motor,Auto-2W,MANUFACTURING,0.5,1.5,PASS,1.35,1.5,Screener,
+UBL,United Breweries,Beverages,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+ULTRACEMCO,UltraTech Cement,Cement,MANUFACTURING,0.25,1.5,PASS,1.35,1.5,Public,
+UNIONBANK,Union Bank,Bank,BANKING,,N/A (Use CAR+NPA),USE_ALT_METRIC,N/A,N/A,NA,Use CAR+NPA
+UNITDSPR,United Spirits,Beverages,MANUFACTURING,0.1,1.5,PASS,1.35,1.5,Screener,
+UPL,UPL,Chemicals/Agro,MANUFACTURING,1.1,1.5,PASS,1.35,1.5,Public,
+VBL,Varun Beverages,Beverages,MANUFACTURING,0.8,1.5,PASS,1.35,1.5,Screener,
+VEDL,Vedanta,Metals/Mining,MANUFACTURING,1.4,1.5,BORDERLINE,1.35,1.5,Public,BORDERLINE at 1.5
+VOLTAS,Voltas,Consumer Durables,MANUFACTURING,0.05,1.5,PASS,1.35,1.5,Screener,
+WIPRO,Wipro,IT,SERVICES,0.03,0.5,PASS,0.45,0.5,Public,
+ZEEL,Zee Entertainment,Media,SERVICES,0.1,0.5,PASS,0.45,0.5,Public,
+ZYDUSLIFE,Zydus Lifesciences,Pharma,MANUFACTURING,0.12,1.5,PASS,1.35,1.5,Screener,

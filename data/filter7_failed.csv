@@ -1,0 +1,12 @@
+ticker,company_name,sector,macro_bucket,de_ratio,de_threshold,f7_status,f7_note
+ABFRL,Aditya Birla Fashion,Retail,SERVICES,1.2,0.5,FAIL,D/E 1.20 exceeds SERVICES threshold of 0.5; Elevated D/E for asset-light sector
+ADANIGREEN,Adani Green Energy,Power-Renewable,MANUFACTURING,3.8,1.5,FAIL,D/E 3.80 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+BHARTIARTL,Bharti Airtel,Telecom,MANUFACTURING,2.5,1.5,FAIL,D/E 2.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+GMRINFRA,GMR Airports Infra,Infrastructure,MANUFACTURING,2.5,1.5,FAIL,D/E 2.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+GODREJPROP,Godrej Properties,Real Estate,MANUFACTURING,1.8,1.5,FAIL,D/E 1.80 exceeds MANUFACTURING threshold of 1.5
+IDEA,Vodafone Idea,Telecom,MANUFACTURING,-1.0,1.5,AUTO_FAIL,Negative equity — company excluded
+INDIGO,InterGlobe Aviation,Aviation,SERVICES,0.8,0.5,FAIL,D/E 0.80 exceeds SERVICES threshold of 0.5; Elevated D/E for asset-light sector
+JSWSTEEL,JSW Steel,Steel,MANUFACTURING,1.5,1.5,FAIL,D/E 1.50 exceeds MANUFACTURING threshold of 1.5
+POWERGRID,Power Grid Corp,Power-Transmission,MANUFACTURING,1.5,1.5,FAIL,D/E 1.50 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+TATAPOWER,Tata Power,Power,MANUFACTURING,2.2,1.5,FAIL,D/E 2.20 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5
+TORNTPOWER,Torrent Power,Power,MANUFACTURING,1.8,1.5,FAIL,D/E 1.80 exceeds MANUFACTURING threshold of 1.5; May PASS under sector-specific 3.0 threshold — verify ICR >= 1.5

@@ -1,0 +1,12 @@
+symbol,name,sector,sub_sector,long_term_debt,short_term_debt,total_equity,tier1_car,gross_npa_pct,icr,negative_equity,notes
+HDFCBANK,HDFC Bank,Banks,,,,,16.2,1.24,,,Benchmark validation
+ICICIBANK,ICICI Bank,Banks,,,,,16.1,1.96,,,Benchmark validation
+IDEA,Vodafone Idea,Telecom,,500,300,-10,,,,TRUE,Negative equity auto-fail
+NTPC,NTPC,Power,Power Generation,1360,0,1000,,,2.1,,Benchmark D/E=1.36
+JSWSTEEL,JSW Steel,Steel,,1500,0,1000,,,,,Benchmark D/E=1.50 borderline
+BAJAJ-AUTO,Bajaj Auto,Auto,,0,0,1000,,,,,Benchmark D/E=0.00
+TATAMOTORS,Tata Motors,Auto,,1300,0,1000,,,,,Benchmark D/E=1.30
+HINDUNILVR,HUL,FMCG,,0,0,1000,,,,,Benchmark D/E=0.00
+INFY,Infosys,IT,,80,0,1000,,,,,Benchmark D/E=0.08
+TCS,TCS,Software,,0,0,1000,,,,,Benchmark D/E=0.00
+BIOCON,Biocon,Pharma,,1200,0,1000,,,,,Benchmark D/E=1.20
